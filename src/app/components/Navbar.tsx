@@ -17,6 +17,7 @@ export default function Navbar() {
 
   const menuItems = [
     { href: '/', label: 'Home' },
+    { href: '#experience', label: 'Experience' },
     { href: '/about', label: 'About' },
     { href: '/projects', label: 'Projects' },
     { href: '/blogs', label: 'Blogs' },
@@ -37,11 +38,10 @@ export default function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`transition-colors ${
-                  pathname === item.href
+                className={`transition-colors ${pathname === item.href
                     ? 'text-primary font-semibold'
                     : 'hover:text-primary'
-                }`}
+                  }`}
               >
                 {item.label}
               </Link>
@@ -95,11 +95,10 @@ export default function Navbar() {
                   >
                     <Link
                       href={item.href}
-                      className={`block py-2 transition-colors ${
-                        pathname === item.href
+                      className={`block py-2 transition-colors ${pathname === item.href
                           ? 'text-primary font-semibold'
                           : 'hover:text-primary'
-                      }`}
+                        }`}
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       {item.label}

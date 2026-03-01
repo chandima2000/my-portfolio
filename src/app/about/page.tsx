@@ -27,12 +27,11 @@ export default function About() {
         {...fadeInUp}
       >
         <p className="text-lg text-secondary max-w-3xl mx-auto text-center">
-          I&apos;m a passionate Software Engineer with expertise in building modern web applications.
-          With a strong foundation in both frontend and backend technologies, I create seamless
-          user experiences and robust server-side solutions. I&apos;m deeply curious about the advancements in
-          <span className="text-primary font-medium"> Artificial Intelligence, DevOps practices</span>, and
-          <span className="text-primary font-medium"> cutting-edge research</span>. I&apos;m driven by a desire to innovate,
-          automate, and constantly explore new knowledge frontiers.
+          I am a Software Engineer specialized in <span className="text-primary font-medium">Artificial Intelligence</span> (GPA 3.82) with a focus on bridging the gap between applied R&D and production-ready systems[cite: 12].
+
+          I move beyond unstructured development by adopting the <span className="text-primary font-medium">BMAD (Breakthrough Method for Agile AI-Driven Development)</span> methodology to ensure every solution I ship is maintainable, scalable, and rooted in solid engineering principles[cite: 8].
+
+          During my time at BISTEC Global Services, I architected <span className="text-primary font-medium">high-precision RAG pipelines</span> and multi-agent orchestration systems that achieved over 95% automated accuracy[cite: 20, 23, 34]. I am driven to turn ambiguous business problems into functional, cloud-deployed systems using <span className="text-primary font-medium">Next.js, FastAPI, and Terraform</span>[cite: 9, 28, 29, 30].
         </p>
 
       </motion.section>
@@ -213,13 +212,13 @@ export default function About() {
         </motion.div>
       </motion.section>
 
-       {/* Educations */}
-       <motion.h2
-          className="section-title"
-          {...fadeInUp}
-        >
-          Educations
-        </motion.h2>
+      {/* Educations */}
+      <motion.h2
+        className="section-title"
+        {...fadeInUp}
+      >
+        Educations
+      </motion.h2>
       <motion.div
         className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6"
         variants={staggerContainer}
