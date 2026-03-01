@@ -21,7 +21,7 @@ export default function Hero() {
             {/* Wavy rotating circle */}
             <motion.div
               className="absolute"
-              
+
             />
             <motion.svg
               className="w-[300px] xl:w-[506px] h-[300px] xl:h-[506px]"
@@ -37,9 +37,9 @@ export default function Hero() {
                 strokeWidth='4'
                 strokeLinecap='round'
                 strokeLinejoin='round'
-                initial={{strokeDasharray: '24 10 0 0'}}
+                initial={{ strokeDasharray: '24 10 0 0' }}
                 animate={{
-                  strokeDasharray:['15 120 25 25', '16 25 92 72', '4 250 22 22'],
+                  strokeDasharray: ['15 120 25 25', '16 25 92 72', '4 250 22 22'],
                   rotate: [120, 360]
                 }}
                 transition={{
@@ -52,7 +52,7 @@ export default function Hero() {
 
             {/* Profile Image */}
             <Image
-              src="./profile/profile.jpg"
+              src="./profile/profile.png"
               alt="Profile"
               width={300}
               height={300}
