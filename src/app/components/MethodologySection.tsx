@@ -7,28 +7,28 @@ import { HiOutlineLightBulb, HiOutlineCode, HiOutlineClipboardCheck, HiOutlineSh
 const steps = [
     {
         title: "Solutioning",
-        description: "Establishing engineering maturity through PRD creation, UX planning, and architectural decision-making.",
+        description: "Transforming ambiguous business problems into structured system designs via PRD creation and architectural decision-making.",
         icon: HiOutlineLightBulb,
         color: "text-amber-500",
         bg: "bg-amber-500/10",
     },
     {
-        title: "Implementation",
-        description: "High-speed, AI-assisted development using Next.js and React, guided by strict architectural patterns.",
+        title: "AI-Native Development",
+        description: "Accelerating the engineering lifecycle using advanced agentic tools, ensuring high-precision implementation of complex logic.",
         icon: HiOutlineCode,
         color: "text-blue-500",
         bg: "bg-blue-500/10",
     },
     {
         title: "Adversarial Review",
-        description: "Rigorous code review using AI agents to challenge logic, security, and performance before merging.",
+        description: "Challenging every logic gate and security protocol using AI-subagents to identify vulnerabilities before they reach production.",
         icon: HiOutlineShieldCheck,
         color: "text-purple-500",
         bg: "bg-purple-500/10",
     },
     {
-        title: "Validation",
-        description: "End-to-end verification through traceability matrices and automated test suites for guaranteed quality.",
+        title: "Automated Validation",
+        description: "Leveraging browser-based subagents and automated test suites to ensure 95%+ accuracy in end-to-end user flows.",
         icon: HiOutlineClipboardCheck,
         color: "text-green-500",
         bg: "bg-green-500/10",
@@ -47,16 +47,18 @@ export default function MethodologySection() {
                     variants={staggerContainer}
                 >
                     <motion.h2
-                        className="text-3xl md:text-5xl font-bold mb-4"
+                        className="text-3xl md:text-4xl font-bold mb-6 tracking-tight text-gray-800 dark:text-gray-100"
                         variants={fadeInUp}
                     >
-                        The BMAD <span className="text-primary italic">Philosophy</span>
+                        My Engineering <span className="text-primary italic">Process</span>
                     </motion.h2>
                     <motion.p
-                        className="text-gray-600 dark:text-gray-400 max-w-2xl mx-auto"
+                        className="text-gray-600 dark:text-gray-400 max-w-3xl mx-auto text-lg leading-relaxed"
                         variants={fadeInUp}
                     >
-                        Engineering maturity in the age of AI. My development process is powered by a Disciplined Workflow that ensures every line of code serves a verified architectural purpose.
+                        I deliver high-integrity software by following a disciplined workflow.
+                        My approach bridges the gap between complex requirements and production-ready systems
+                        through a verified, four-stage methodology.
                     </motion.p>
                 </motion.div>
 

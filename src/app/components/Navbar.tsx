@@ -17,8 +17,8 @@ export default function Navbar() {
 
   const menuItems = [
     { href: '/', label: 'Home' },
-    { href: '/experience', label: 'Experience' },
     { href: '/about', label: 'About' },
+    { href: '/experience', label: 'Experience' },
     { href: '/projects', label: 'Projects' },
     { href: '/blogs', label: 'Blogs' },
     { href: '/contact', label: 'Contact' },
@@ -29,7 +29,7 @@ export default function Navbar() {
       <div className="container max-w-7xl mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="text-xl font-bold text-primary">
-            Chandima&trade;
+            Chandima
           </Link>
 
           {/* Desktop Menu */}

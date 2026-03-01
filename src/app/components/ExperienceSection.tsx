@@ -3,27 +3,12 @@
 import { motion } from 'framer-motion';
 import { workExperiences } from '@/contents/work-experience';
 import { featuredProjects } from '@/contents/featured-projects';
-import { fadeInUp, staggerContainer } from '@/utils/animations';
 import FeaturedProjectCard from './FeaturedProjectCard';
 
 export default function ExperienceSection() {
     return (
         <section id="experience" className="py-24 bg-gray-50/50 dark:bg-gray-950/50">
             <div className="container max-w-6xl mx-auto px-4">
-                <motion.div
-                    className="text-center mb-16"
-                    initial="initial"
-                    whileInView="animate"
-                    viewport={{ once: true }}
-                    variants={staggerContainer}
-                >
-                    <motion.h2 className="text-4xl md:text-5xl font-bold mb-4" variants={fadeInUp}>
-                        Professional <span className="text-primary">Journey</span>
-                    </motion.h2>
-                    <motion.p className="text-gray-600 dark:text-gray-400" variants={fadeInUp}>
-                        A timeline of my growth as a Software Engineer and AI specialist.
-                    </motion.p>
-                </motion.div>
 
                 <div className="relative border-l-2 border-gray-200 dark:border-gray-800 ml-4 md:ml-0 pl-8 md:pl-0">
                     {workExperiences.map((exp, index) => (
