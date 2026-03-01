@@ -35,7 +35,7 @@ export default function Contact() {
       })
 
       if (!response.ok) throw new Error('Failed to send message')
-      
+
       setStatus('success')
       setFormData({ name: '', email: '', message: '' })
     } catch {
@@ -52,16 +52,16 @@ export default function Contact() {
 
   return (
     <div className="container max-w-7xl mx-auto py-12">
-      <motion.h1 
+      <motion.h1
         className="text-4xl font-bold mb-8 text-center"
         {...fadeInUp}
       >
         Contact Me
       </motion.h1>
-      
+
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
         {/* Contact Information */}
-        <motion.div 
+        <motion.div
           className="space-y-8"
           {...slideInLeft}
         >
@@ -72,14 +72,14 @@ export default function Contact() {
               opportunities to be part of your visions.
             </p>
           </motion.div>
-          
-          <motion.div 
+
+          <motion.div
             className="space-y-4"
             variants={fadeIn}
             initial="initial"
             animate="animate"
           >
-            <motion.div 
+            <motion.div
               className="flex items-center gap-4"
               variants={fadeInUp}
               whileHover={{ x: 10 }}
@@ -89,12 +89,12 @@ export default function Contact() {
               <div>
                 <h3 className="font-semibold">Email</h3>
                 <a href="mailto:hychandima727@gmail.com" className="text-secondary hover:text-primary">
-                hychandima727@gmail.com
+                  hychandima727@gmail.com
                 </a>
               </div>
             </motion.div>
-            
-            <motion.div 
+
+            <motion.div
               className="flex items-center gap-4"
               variants={fadeInUp}
               whileHover={{ x: 10 }}
@@ -108,8 +108,8 @@ export default function Contact() {
                 </a>
               </div>
             </motion.div>
-            
-            <motion.div 
+
+            <motion.div
               className="flex items-center gap-4"
               variants={fadeInUp}
               whileHover={{ x: 10 }}
@@ -118,19 +118,19 @@ export default function Contact() {
               <FaMapMarkerAlt className="h-6 w-6 text-primary" />
               <div>
                 <h3 className="font-semibold">Location</h3>
-                <p className="text-secondary">Western Province, Sri Lanka</p>
+                <p className="text-secondary">Colombo, Sri Lanka</p>
               </div>
             </motion.div>
           </motion.div>
         </motion.div>
-        
+
         {/* Contact Form */}
-        <motion.div 
+        <motion.div
           className="bg-white dark:bg-dark/50 p-6 rounded-lg shadow-md"
           {...slideInRight}
         >
-          <motion.form 
-            onSubmit={handleSubmit} 
+          <motion.form
+            onSubmit={handleSubmit}
             className="space-y-6"
             variants={fadeIn}
             initial="initial"
@@ -150,7 +150,7 @@ export default function Contact() {
                 className="w-full px-4 py-2 rounded-md border border-gray-300 dark:border-gray-700 bg-white dark:bg-dark focus:ring-2 focus:ring-primary focus:border-transparent"
               />
             </motion.div>
-            
+
             <motion.div variants={fadeInUp}>
               <label htmlFor="email" className="block text-sm font-medium mb-2">
                 Email
@@ -165,7 +165,7 @@ export default function Contact() {
                 className="w-full px-4 py-2 rounded-md border border-gray-300 dark:border-gray-700 bg-white dark:bg-dark focus:ring-2 focus:ring-primary focus:border-transparent"
               />
             </motion.div>
-            
+
             <motion.div variants={fadeInUp}>
               <label htmlFor="message" className="block text-sm font-medium mb-2">
                 Message
@@ -180,7 +180,7 @@ export default function Contact() {
                 className="w-full px-4 py-2 rounded-md border border-gray-300 dark:border-gray-700 bg-white dark:bg-dark focus:ring-2 focus:ring-primary focus:border-transparent"
               />
             </motion.div>
-            
+
             <motion.button
               type="submit"
               disabled={status === 'loading'}
@@ -190,9 +190,9 @@ export default function Contact() {
             >
               {status === 'loading' ? 'Sending...' : 'Send Message'}
             </motion.button>
-            
+
             {status === 'success' && (
-              <motion.p 
+              <motion.p
                 className="text-green-500 text-center"
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -200,9 +200,9 @@ export default function Contact() {
                 Message sent successfully!
               </motion.p>
             )}
-            
+
             {status === 'error' && (
-              <motion.p 
+              <motion.p
                 className="text-red-500 text-center"
                 initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
