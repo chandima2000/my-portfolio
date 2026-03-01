@@ -1,8 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion';
-import Image from 'next/image';
-import { FaGithub, FaExternalLinkAlt, FaDatabase } from 'react-icons/fa';
+import { FaDatabase } from 'react-icons/fa';
 import { Project } from '@/types';
 import { cardHoverSmall, fadeInUp } from '@/utils/animations';
 

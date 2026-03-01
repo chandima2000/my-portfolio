@@ -3,7 +3,7 @@ import Hero from "./components/Hero";
 import Projects from "./components/Projects";
 import TechProfile from "./components/TechProfile";
 import MethodologySection from "./components/MethodologySection";
-import ExperienceSection from "./components/ExperienceSection";
+import ExperienceIntro from "./components/ExperienceIntro";
 
 
 export default function Home() {
@@ -11,7 +11,7 @@ export default function Home() {
     <main>
       <Hero />
       <MethodologySection />
-      <ExperienceSection />
+      <ExperienceIntro />
       <Projects />
       <Blogs />
       <TechProfile />
