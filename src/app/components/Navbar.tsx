@@ -18,6 +18,7 @@ export default function Navbar() {
   const menuItems = [
     { href: '/', label: 'Home' },
     { href: '/about', label: 'About' },
+    { href: '/experience', label: 'Experience' },
     { href: '/projects', label: 'Projects' },
     { href: '/blogs', label: 'Blogs' },
     { href: '/contact', label: 'Contact' },
@@ -28,7 +29,7 @@ export default function Navbar() {
       <div className="container max-w-7xl mx-auto px-4">
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="text-xl font-bold text-primary">
-            Chandima&trade;
+            Chandima
           </Link>
 
           {/* Desktop Menu */}
@@ -37,11 +38,10 @@ export default function Navbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={`transition-colors ${
-                  pathname === item.href
-                    ? 'text-primary font-semibold'
-                    : 'hover:text-primary'
-                }`}
+                className={`transition-colors ${pathname === item.href
+                  ? 'text-primary font-semibold'
+                  : 'hover:text-primary'
+                  }`}
               >
                 {item.label}
               </Link>
@@ -95,11 +95,10 @@ export default function Navbar() {
                   >
                     <Link
                       href={item.href}
-                      className={`block py-2 transition-colors ${
-                        pathname === item.href
-                          ? 'text-primary font-semibold'
-                          : 'hover:text-primary'
-                      }`}
+                      className={`block py-2 transition-colors ${pathname === item.href
+                        ? 'text-primary font-semibold'
+                        : 'hover:text-primary'
+                        }`}
                       onClick={() => setIsMobileMenuOpen(false)}
                     >
                       {item.label}
