@@ -28,11 +28,7 @@ export default function ExperienceIntro() {
                     </motion.h2>
 
                     <motion.p className="text-lg md:text-xl text-gray-600 dark:text-gray-400 mb-8 leading-relaxed" variants={fadeInUp}>
-<<<<<<< HEAD
                         Currently an <span className="text-primary font-bold">AI Engineer at ClinicRoom AI</span>, an Australian health-tech startup. I build LLM products for doctors, from architecture and AI pipelines to cloud deployment and web and mobile apps, using the BMAD methodology.
-=======
-                        Currently focused on AI-Native Project Leadership and R&D at <span className="text-primary font-bold">BISTEC Global Services</span>. I specialize in transforming complex business requirements into high-precision, production-ready AI systems using the BMAD methodology.
->>>>>>> 811ebcbd7d0af1eb690c57cffbf004d253a5cb22
                     </motion.p>
 
                     <motion.div className="flex flex-wrap justify-center gap-4" variants={fadeInUp}>
