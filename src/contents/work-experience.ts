@@ -2,7 +2,6 @@ import { WorkExperience } from "@/types";
 
 export const workExperiences: WorkExperience[] = [
     {
-<<<<<<< HEAD
         id: "clinicroom-ai",
         role: "AI Engineer",
         company: "ClinicRoom AI",
@@ -45,17 +44,11 @@ export const workExperiences: WorkExperience[] = [
         projectIds: ["education-handover", "education-production-stability", "education-podcaster-integration", "payments-architecture"],
     },
     {
-=======
->>>>>>> 811ebcbd7d0af1eb690c57cffbf004d253a5cb22
         id: "bistec-internship",
         role: "Software Engineer Intern (AI)",
         company: "BISTEC Global Services",
         location: "Hybrid/Colombo, Sri Lanka",
-<<<<<<< HEAD
         period: "Sep 2025 - Mar 2026",
-=======
-        period: "Sep 2025 - Feb 2026",
->>>>>>> 811ebcbd7d0af1eb690c57cffbf004d253a5cb22
         description: [
             "AI-Native Project Leadership: Led the Research and Development for multiple AI projects, focusing on transforming complex business requirements into functional, production-ready systems.",
             "BMAD Methodology Adoption: Adopted the BMAD (Breakthrough Method for Agile AI-Driven Development) methodology to streamline the AI development lifecycle, ensuring all solutions were maintainable and scalable.",

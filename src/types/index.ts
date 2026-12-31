@@ -21,6 +21,9 @@ export interface WorkExperience {
   company: string;
   location: string;
   period: string;
+  previousRoles?: { role: string; period: string }[];
+  links?: { label: string; href: string }[];
+  note?: string;
   description: string[];
   technologies: string[];
   projectIds?: string[];
