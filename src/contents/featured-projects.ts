@@ -119,7 +119,6 @@ export const featuredProjects: Project[] = [
         outcome: "A ranked fix list with an operator checklist, root causes for real customer cases, and restored access for an affected customer while the code fix is planned."
     },
     {
-    {
         id: "lumini-consulting",
         title: "Lumini Consulting",
         description: "Commercial Due Diligence AI Tool focused on providing verifiable, citeable insights from unstructured interview transcripts.",
