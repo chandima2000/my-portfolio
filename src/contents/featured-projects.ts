@@ -2,6 +2,7 @@ import { Project } from "@/types";
 
 export const featuredProjects: Project[] = [
     {
+<<<<<<< HEAD
         id: "clinicroom-podcaster",
         title: "Podcaster: AI Generation Pipeline",
         description: "Turns medical study notes, guideline PDFs and uploaded documents into two-host audio podcasts for doctors, on web, iOS and Android.",
@@ -119,6 +120,8 @@ export const featuredProjects: Project[] = [
         outcome: "A ranked fix list with an operator checklist, root causes for real customer cases, and restored access for an affected customer while the code fix is planned."
     },
     {
+=======
+>>>>>>> 811ebcbd7d0af1eb690c57cffbf004d253a5cb22
         id: "lumini-consulting",
         title: "Lumini Consulting",
         description: "Commercial Due Diligence AI Tool focused on providing verifiable, citeable insights from unstructured interview transcripts.",

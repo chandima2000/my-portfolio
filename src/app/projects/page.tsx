@@ -9,7 +9,7 @@ import { fadeInUp, staggerContainer, cardHoverSmall } from '@/utils/animations'
 export default function Projects() {
   return (
     <div className="container max-w-7xl mx-auto py-12">
-      <motion.h1 
+      <motion.h1
         className="text-4xl font-bold mb-4 text-center"
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -17,7 +17,7 @@ export default function Projects() {
       >
         My Projects
       </motion.h1>
-      <motion.p 
+      <motion.p
         className="text-lg text-secondary mb-24 text-center"
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -25,8 +25,8 @@ export default function Projects() {
       >
         Here are some of my recent projects. Click on the links to view the code or live demo.
       </motion.p>
-      
-      <motion.div 
+
+      <motion.div
         className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8"
         variants={staggerContainer}
         initial="initial"
@@ -39,29 +39,31 @@ export default function Projects() {
             variants={fadeInUp}
             {...cardHoverSmall}
           >
-            <motion.div 
-              className="aspect-video bg-gray-200 dark:bg-gray-800"
-              whileHover={{ scale: 1.05 }}
-              transition={{ type: "spring", stiffness: 300 }}
-            >
-              <Image
-                src={project.image}
-                alt={project.title}
-                className="object-cover w-full h-full"
-                width={500}
-                height={500}
-              />
-            </motion.div>
-            
+            {project.image && (
+              <motion.div
+                className="aspect-video bg-gray-200 dark:bg-gray-800"
+                whileHover={{ scale: 1.05 }}
+                transition={{ type: "spring", stiffness: 300 }}
+              >
+                <Image
+                  src={project.image}
+                  alt={project.title}
+                  className="object-cover w-full h-full"
+                  width={500}
+                  height={500}
+                />
+              </motion.div>
+            )}
+
             <div className="p-6 flex flex-col flex-grow">
-              <motion.h3 
+              <motion.h3
                 className="text-xl font-semibold mb-2"
                 whileHover={{ x: 5 }}
                 transition={{ type: "spring", stiffness: 300 }}
               >
                 {project.title}
               </motion.h3>
-              <motion.p 
+              <motion.p
                 className="text-secondary mb-4"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
@@ -69,8 +71,8 @@ export default function Projects() {
               >
                 {project.description}
               </motion.p>
-              
-              <motion.div 
+
+              <motion.div
                 className="flex flex-wrap gap-2 mb-4"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
@@ -89,21 +91,23 @@ export default function Projects() {
               </motion.div>
 
               {/* Buttons section pushed to bottom */}
-              <motion.div 
+              <motion.div
                 className="mt-auto pt-4 flex gap-4"
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.4 }}
               >
-                <a
-                  href={project.githubLink}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-2 px-4 py-2 dark:bg-rose-500 text-sm text-black hover:text-white rounded-md transition-colors"
-                >
-                  <FaGithub className="h-5 w-5" />
-                  <span>Code</span>
-                </a>
+                {project.githubLink && (
+                  <a
+                    href={project.githubLink}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center justify-center gap-2 px-4 py-2 dark:bg-rose-500 text-sm text-black hover:text-white rounded-md transition-colors"
+                  >
+                    <FaGithub className="h-5 w-5" />
+                    <span>Code</span>
+                  </a>
+                )}
 
                 {project.demoLink && (
                   <a

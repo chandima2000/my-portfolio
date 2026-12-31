@@ -26,13 +26,10 @@ export default function About() {
         className="mb-16"
         {...fadeInUp}
       >
-        <p className="text-lg text-secondary max-w-3xl mx-auto text-center">
-          I&apos;m a passionate Software Engineer with expertise in building modern web applications.
-          With a strong foundation in both frontend and backend technologies, I create seamless
-          user experiences and robust server-side solutions. I&apos;m deeply curious about the advancements in
-          <span className="text-primary font-medium"> Artificial Intelligence, DevOps practices</span>, and
-          <span className="text-primary font-medium"> cutting-edge research</span>. I&apos;m driven by a desire to innovate,
-          automate, and constantly explore new knowledge frontiers.
+        <p className="text-lg text-secondary max-w-4xl mx-auto text-center leading-relaxed">
+          I am a Computer Science undergraduate at the <span className="text-primary font-medium">University of Kelaniya</span>, specializing in Artificial Intelligence with a <span className="text-primary font-medium">GPA of 3.82</span>. My expertise lies in bridging the gap between applied Research & Development and production-grade systems by adopting the <span className="text-primary font-medium">BMAD (Breakthrough Method for Agile AI-Driven Development)</span> methodology.
+
+          During my tenure at BISTEC Global Services, I have successfully delivered diverse <span className="text-primary font-medium">AI projects</span> and <span className="text-primary font-medium">full-stack applications</span>, leveraging my proficiency in multiple languages including <span className="text-primary font-medium">Python, Java, and JavaScript</span>. I architected high-precision RAG pipelines and multi-agent systems integrated with multimodal validation and AI guardrails. My commitment to engineering maturity extends to <span className="text-primary font-medium">DevOps practices</span>, where I manage full deployment lifecycles from Azure DevOps to GCP using Terraform to ensure infrastructure reliability.
         </p>
 
       </motion.section>
@@ -108,6 +105,7 @@ export default function About() {
               <li>SQL Server</li>
               <li>MongoDB</li>
               <li>FAISS</li>
+              <li>PGVector</li>
             </ul>
           </motion.div>
 
@@ -140,9 +138,9 @@ export default function About() {
               <h3 className="text-xl font-semibold mb-2">Tools</h3>
             </div>
             <ul className="text-secondary space-y-2">
-              <li>Git / GitHub Actions</li>
+              <li>Git / GitHub Actions, Azure DevOps</li>
               <li>Docker</li>
-              <li>Kubernetes</li>
+              <li>Terraform</li>
               <li>Kafka</li>
               <li>Grafana</li>
               <li>Keycloak</li>
@@ -160,10 +158,11 @@ export default function About() {
               <h3 className="text-xl font-semibold mb-2">Cloud Services</h3>
             </div>
             <ul className="text-secondary space-y-2">
-              <li>AWS</li>
+              <li>GCP</li>
               <li>Azure</li>
               <li>Firebase</li>
               <li>Supabase</li>
+              <li>Oracle</li>
             </ul>
           </motion.div>
         </motion.div>
@@ -213,13 +212,13 @@ export default function About() {
         </motion.div>
       </motion.section>
 
-       {/* Educations */}
-       <motion.h2
-          className="section-title"
-          {...fadeInUp}
-        >
-          Educations
-        </motion.h2>
+      {/* Educations */}
+      <motion.h2
+        className="section-title"
+        {...fadeInUp}
+      >
+        Educations
+      </motion.h2>
       <motion.div
         className="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6"
         variants={staggerContainer}

@@ -21,7 +21,7 @@ export default function Hero() {
             {/* Wavy rotating circle */}
             <motion.div
               className="absolute"
-              
+
             />
             <motion.svg
               className="w-[300px] xl:w-[506px] h-[300px] xl:h-[506px]"
@@ -37,9 +37,9 @@ export default function Hero() {
                 strokeWidth='4'
                 strokeLinecap='round'
                 strokeLinejoin='round'
-                initial={{strokeDasharray: '24 10 0 0'}}
+                initial={{ strokeDasharray: '24 10 0 0' }}
                 animate={{
-                  strokeDasharray:['15 120 25 25', '16 25 92 72', '4 250 22 22'],
+                  strokeDasharray: ['15 120 25 25', '16 25 92 72', '4 250 22 22'],
                   rotate: [120, 360]
                 }}
                 transition={{
@@ -52,7 +52,7 @@ export default function Hero() {
 
             {/* Profile Image */}
             <Image
-              src="./profile/profile.jpg"
+              src="./profile/profile.png"
               alt="Profile"
               width={300}
               height={300}
@@ -110,33 +110,50 @@ export default function Hero() {
           </motion.div>
 
           <motion.div
-            className="flex flex-col md:flex-row justify-center gap-4"
+            className="flex flex-wrap justify-center items-center gap-4"
             {...fadeInUp}
             transition={{ delay: 0.6 }}
           >
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+            {/* Primary Action */}
+            <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
               <Link
                 href="/projects"
-                className="bg-primary inline-block w-full md:w-auto text-white px-8 py-3 rounded-lg hover:bg-primary/90 transition-colors"
+                className="group relative flex items-center gap-2 px-8 py-4 bg-primary text-white font-bold rounded-2xl hover:bg-primary/90 transition-all shadow-lg shadow-primary/20"
               >
-                View Projects
+                <span>View Projects</span>
+                <motion.span
+                  animate={{ x: [0, 5, 0] }}
+                  transition={{ duration: 1.5, repeat: Infinity }}
+                >
+                  →
+                </motion.span>
               </Link>
             </motion.div>
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+
+            {/* Secondary Action */}
+            <motion.div whileHover={{ scale: 1.02 }} whileTap={{ scale: 0.98 }}>
               <Link
                 href="/contact"
-                className="inline-block w-full bg-green-500 md:w-auto text-gray-800 dark:text-white px-8 py-3 rounded-lg hover:bg-gray-300 dark:hover:bg-green-600 transition-colors"
+                className="px-8 py-4 border-2 border-gray-200 dark:border-gray-800 text-gray-700 dark:text-gray-200 font-bold rounded-2xl hover:border-primary/50 hover:text-primary transition-all bg-white/50 dark:bg-gray-950/50 backdrop-blur-sm"
               >
-                Contact Me
+                Let&apos;s Talk
               </Link>
             </motion.div>
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
+
+            {/* Tertiary / Small Action */}
+            <motion.div whileHover={{ y: -2 }} whileTap={{ scale: 0.95 }}>
               <a
                 href="./cv/Chandima_Maduwantha.pdf"
                 download
-                className="inline-block w-full bg-red-500 text-white px-8 py-3 rounded-lg hover:bg-red-700 transition-colors md:w-auto text-center"
+                className="flex items-center gap-2 px-6 py-4 text-gray-500 dark:text-gray-400 hover:text-gray-800 dark:hover:text-white font-medium transition-all"
               >
-                Download CV
+                <motion.span
+                  animate={{ y: [0, 2, 0] }}
+                  transition={{ duration: 2, repeat: Infinity }}
+                >
+                  ↓
+                </motion.span>
+                <span>Download CV</span>
               </a>
             </motion.div>
           </motion.div>
